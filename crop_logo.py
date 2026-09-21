@@ -1,6 +1,8 @@
 from PIL import Image, ImageDraw
 import os
 
+import utils.transport
+import utils.session
 def make_circular_crop(img_path):
     img = Image.open(img_path).convert("RGBA")
     width, height = img.size
